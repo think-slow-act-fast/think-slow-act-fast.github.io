@@ -78,9 +78,13 @@ h1 { font-weight: 700; letter-spacing: -.035em; line-height: 1.1; text-wrap: bal
 .authors span { white-space: nowrap; }
 .authors sup { line-height: 0; font-size: .75em; }
 .affiliation { margin-top: .25rem; }
+.authors a, .affiliation a { text-decoration: none; }
+.authors a:hover, .affiliation a:hover { text-decoration: underline; }
 .contribution { color: var(--muted); font-size: .9rem; }
 .resources { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; padding: 0; margin: 1.05rem 0 0; }
 .resources li { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--line); border-radius: .42rem; padding: .35rem .7rem; background: #fafaf9; font-size: .9rem; }
+.resources a { display: inline-flex; align-items: center; gap: .45rem; color: inherit; text-decoration: none; }
+.resources li:has(a):hover { border-color: currentColor; }
 .availability { padding-left: .55rem; border-left: 1px solid #c5cbca; color: var(--muted); }
 .paper-icon { width: .74rem; height: .92rem; border: 1.5px solid currentColor; border-radius: 2px; position: relative; }
 .paper-icon::after { position: absolute; content: ""; width: .35rem; top: .25rem; left: .11rem; border-block: 1px solid currentColor; height: .16rem; }
