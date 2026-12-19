@@ -2,7 +2,7 @@
 
 **Distilling Slow Frontier Agents for Dynamic Manipulation**
 
-[Open the project page](https://brian4685380.github.io/think-slow-act-fast/)
+[Open the project page](https://think-slow-act-fast.github.io/)
 
 ## Update the page
 
