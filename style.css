@@ -74,7 +74,7 @@ h1 { font-weight: 700; letter-spacing: -.035em; line-height: 1.1; text-wrap: bal
   background: var(--glyph) center / 70% no-repeat, var(--accent);
 }
 .title-part::before { display: none; }
-.title-logo { width: 1.7em; height: 1.7em; margin-right: .2em; vertical-align: middle; border-radius: .14em; }
+.title-logo { position: relative; top: -.1em; width: 1.7em; height: 1.7em; margin-right: .2em; vertical-align: middle; border-radius: .14em; }
 .subtitle { display: block; max-width: 52rem; margin: .5rem auto 0; font-size: clamp(1.7rem, 3.6vw, 2.85rem); }
 .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: .08rem .45rem; margin-top: 1.35rem; font-size: clamp(1.04rem, 1.55vw, 1.2rem); font-weight: bold; }
 .authors span { white-space: nowrap; }
