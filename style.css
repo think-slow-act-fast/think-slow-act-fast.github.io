@@ -83,6 +83,8 @@ h1 { font-weight: 700; letter-spacing: -.035em; line-height: 1.1; text-wrap: bal
 .lab-logo { width: 2em; height: 2em; margin-right: .45em; vertical-align: middle; }
 .authors a, .affiliation a, .acknowledgements a { color: var(--link); text-decoration: underline; text-decoration-color: rgb(15 114 102 / .35); text-decoration-thickness: 1px; }
 .authors a:hover, .affiliation a:hover, .acknowledgements a:hover { text-decoration-color: currentColor; }
+.acknowledgements .section-lead { max-width: none; text-wrap: pretty; }
+.acknowledgements a { white-space: nowrap; }
 .contribution { color: var(--muted); font-size: .9rem; }
 .resources { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; padding: 0; margin: 1.05rem 0 0; }
 .resources li { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--line); border-radius: .42rem; padding: .35rem .7rem; background: #fafaf9; font-size: .9rem; }
