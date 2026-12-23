@@ -279,5 +279,8 @@ footer a { color: var(--muted); }
 @media (max-width: 37rem) {
   .token-table :is(th, td) { padding: .5rem .25rem; font-size: .82rem; }
 }
-#reconstruction-tokens tr > :nth-child(2) { text-align: left; }
-#reconstruction-tokens td:last-child { white-space: nowrap; }
+.token-table td { white-space: nowrap; }
+.token-table .cost { display: inline-block; min-width: 2.5em; color: #744910; font-weight: bold; }
+@media (max-width: 37rem) {
+  .token-table .cost { display: block; }
+}

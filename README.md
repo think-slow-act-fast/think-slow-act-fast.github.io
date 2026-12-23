@@ -44,3 +44,7 @@ Method 2 uses the original adaptive Rolling Ball v12 collection (32 attempts) an
 ## Reconstruction token usage
 
 The Method 1 table sums input and output tokens once per response across 213 distinct usage records. Rolling Ball v12 reuses the v8 scene build (8,113,333 tokens) and black-circle update (2,039,786). The Moving Basket and Bouncing Ball v9 totals each cover one combined session including validation and collection supervision. These are not per-iteration measurements. The demonstration counts in Method 2 come from separate teacher records.
+
+## Estimated subscription costs
+
+We estimate that Rolling Ball reconstruction used 2% of a US$100 monthly OpenAI subscription. For each displayed amount, multiply the token count by $2 and divide by 10,153,119. Round only the result to the nearest US dollar. The combined estimate uses 27,697,336 reconstruction-related tokens and 30,018,381 collection tokens including retries. First attempts are already included. This proportional allocation assumes a constant share per token across tasks. It is an estimate of subscription usage, not a metered API price.
