@@ -47,4 +47,6 @@ The Method 1 table sums input and output tokens once per response across 213 dis
 
 ## Estimated subscription costs
 
-We estimate that Rolling Ball reconstruction used 2% of a US$100 monthly OpenAI subscription. For each displayed amount, multiply the token count by $2 and divide by 10,153,119. Round only the result to the nearest US dollar. The combined estimate uses 27,697,336 reconstruction-related tokens and 30,018,381 collection tokens including retries. First attempts are already included. This proportional allocation assumes a constant share per token across tasks. It is an estimate of subscription usage, not a metered API price.
+We estimate that Rolling Ball reconstruction used 2% of the weekly limit on a US$100/month OpenAI subscription. Assuming four weeks per month gives a baseline of $100 ÷ 4 × 0.02 = $0.50 for 10,153,119 tokens. Multiply each token count by $0.50 and divide by 10,153,119. Calculate totals before rounding to the nearest cent.
+
+The combined estimate uses 27,697,336 reconstruction-related tokens and 30,018,381 collection tokens including retries. First attempts are already included. The estimated share of the subscription fee is $2.84, or about $3. This assumes a constant share per token across tasks.

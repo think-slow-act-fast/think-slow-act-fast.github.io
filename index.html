@@ -219,15 +219,15 @@
           </section>
           <section id="reconstruction-tokens" class="method-subsection token-table" aria-labelledby="reconstruction-token-title">
             <h4 id="reconstruction-token-title">Simulation reconstruction · Token usage and estimated cost</h4>
-            <p id="cost-estimate">We used a <strong>US$100/month OpenAI subscription</strong>. We estimate that Rolling Ball reconstruction used 2% of our monthly allowance, equivalent to <strong>$2 for 10,153,119 tokens</strong>. We scaled that $2 in proportion to each token count and rounded to the nearest US dollar. These estimates allocate part of our subscription fee and do not represent additional charges.</p>
+            <p id="cost-estimate">We used a <strong>US$100/month OpenAI subscription</strong>. We estimate that Rolling Ball reconstruction used <strong>2% of our weekly limit</strong>. Assuming four weeks per month, that works out to $25 per week and <strong>50¢ for 10,153,119 tokens</strong>. We scaled this estimate in proportion to each token count. The amounts represent shares of our subscription fee and do not incur additional charges.</p>
             <table aria-labelledby="reconstruction-token-title">
               <thead><tr><th scope="col">Task</th><th scope="col">Tokens</th><th scope="col">Estimated cost</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Rolling Ball</th><td>10,153,119</td><td>$2</td></tr>
-                <tr><th scope="row">Moving Basket</th><td>11,332,934</td><td>$2</td></tr>
-                <tr><th scope="row">Bouncing Ball</th><td>6,211,283</td><td>$1</td></tr>
+                <tr><th scope="row">Rolling Ball</th><td>10,153,119</td><td>50¢</td></tr>
+                <tr><th scope="row">Moving Basket</th><td>11,332,934</td><td>56¢</td></tr>
+                <tr><th scope="row">Bouncing Ball</th><td>6,211,283</td><td>31¢</td></tr>
               </tbody>
-              <tfoot><tr><th scope="row">All tasks</th><td>27,697,336</td><td>$5</td></tr></tfoot>
+              <tfoot><tr><th scope="row">All tasks</th><td>27,697,336</td><td>$1.36</td></tr></tfoot>
             </table>
             <p class="section-lead">Rolling Ball covers the shared scene and tabletop marker. Moving Basket and Bouncing Ball also include validation and supervision of demonstration collection. Their logs do not separate these activities. Method 2 reports <a href="#token-usage">demonstration generation</a> separately.</p>
           </section>
@@ -299,17 +299,17 @@
           <section id="token-usage" class="method-subsection token-table" aria-labelledby="token-title">
             <h4 id="token-title">Demonstration collection · Token usage and estimated cost</h4>
             <p>The agent used <strong>30,018,381 tokens</strong> to collect 20 successful demonstrations per task. Totals include the first attempt on each of 20 rollouts and all retries until each rollout succeeded.</p>
-            <p>Each amount estimates the share of our <a href="#cost-estimate">US$100/month OpenAI subscription</a> used for the tokens shown. We rounded each estimate independently, so rounded rows may not add up to the displayed total.</p>
+            <p>Each amount estimates the share of our <a href="#cost-estimate">US$100/month OpenAI subscription</a> used for the tokens shown. We calculate totals before rounding to the nearest cent.</p>
             <table aria-labelledby="token-title">
               <thead><tr><th scope="col">Task</th><th scope="col">First attempts</th><th scope="col">Total with retries</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Rolling Ball</th><td>7,913,691 <span class="cost">$2</span></td><td>13,901,600 <span class="cost">$3</span></td></tr>
-                <tr><th scope="row">Moving Basket</th><td>9,520,788 <span class="cost">$2</span></td><td>10,365,814 <span class="cost">$2</span></td></tr>
-                <tr><th scope="row">Bouncing Ball</th><td>5,049,450 <span class="cost">$1</span></td><td>5,750,967 <span class="cost">$1</span></td></tr>
+                <tr><th scope="row">Rolling Ball</th><td>7,913,691 <span class="cost">39¢</span></td><td>13,901,600 <span class="cost">68¢</span></td></tr>
+                <tr><th scope="row">Moving Basket</th><td>9,520,788 <span class="cost">47¢</span></td><td>10,365,814 <span class="cost">51¢</span></td></tr>
+                <tr><th scope="row">Bouncing Ball</th><td>5,049,450 <span class="cost">25¢</span></td><td>5,750,967 <span class="cost">28¢</span></td></tr>
               </tbody>
-              <tfoot><tr><th scope="row">All tasks</th><td>22,483,929 <span class="cost">$4</span></td><td>30,018,381 <span class="cost">$6</span></td></tr></tfoot>
+              <tfoot><tr><th scope="row">All tasks</th><td>22,483,929 <span class="cost">$1.11</span></td><td>30,018,381 <span class="cost">$1.48</span></td></tr></tfoot>
             </table>
-            <p>We estimate that both stages together used <strong>$11 of the subscription fee</strong>.</p>
+            <p>Together, both stages account for <strong>about $3</strong> of the subscription fee ($2.84 including retries).</p>
             <p class="section-lead">Counts include cached input and model output. Rolling Ball uses the original collection run. Moving Basket and Bouncing Ball use separate runs recorded for token measurement. The <a href="#freezing-title">adaptive freezing study</a> used a separate Rolling Ball run.</p>
           </section>
         </li>
