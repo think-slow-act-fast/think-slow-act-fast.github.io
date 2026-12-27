@@ -284,3 +284,11 @@ footer a { color: var(--muted); }
 @media (max-width: 37rem) {
   .token-table .cost { display: block; }
 }
+
+.citation { margin-top: 1rem; background: var(--pale); border: 1px solid var(--border); border-radius: .55rem; padding: 1rem; }
+.citation pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .875rem; line-height: 1.6; }
+#copy-bibtex { float: right; margin: 0 0 .5rem .6rem; padding: .4rem .65rem; border: 1px solid var(--accent); border-radius: .4rem; color: var(--link); background: white; font-size: .875rem; font-weight: bold; }
+#copy-bibtex:hover { background: var(--panel); }
+@media (max-width: 44rem) {
+  #copy-bibtex { float: none; margin: 0 0 .7rem; }
+}

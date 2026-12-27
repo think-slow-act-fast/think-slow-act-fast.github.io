@@ -111,3 +111,19 @@ reconstructionTask.addEventListener("change", () => {
 });
 selectReconstruction();
 reconstructionTask.parentElement.hidden = false;
+
+const copyBibtex = document.querySelector("#copy-bibtex");
+const citation = document.querySelector("#citation-text");
+let resetCopyLabel;
+copyBibtex.hidden = false;
+copyBibtex.addEventListener("click", async () => {
+  clearTimeout(resetCopyLabel);
+  try {
+    await navigator.clipboard.writeText(citation.textContent);
+    copyBibtex.textContent = "Copied!";
+  } catch {
+    window.getSelection().selectAllChildren(citation);
+    copyBibtex.textContent = "Selected for manual copy";
+  }
+  resetCopyLabel = setTimeout(() => { copyBibtex.textContent = "Copy BibTeX"; }, 2500);
+});
